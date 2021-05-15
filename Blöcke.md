@@ -1,4 +1,4 @@
-Name | ingame | Textur
+Name | ingame | Textur 
 --- | --- | --- 
 Stein | stone | ![stone](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/stone.png)
 Erde | dirt | ![dirt](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/dirt.png)
