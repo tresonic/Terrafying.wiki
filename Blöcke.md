@@ -14,7 +14,7 @@ Kies | gravel | ![gravel](https://github.com/Tresonic/Terrafying/blob/main/core/
 Sand | sand | ![sand](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/sand.png)
 Bruchstein | cobble | ![cobble](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/cobble.png)
 Eichenholz | oakwood | ![oakwood](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/oakwood.png)
-Eichneplanken | oakplanks | ![oakplanks](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/oakwoodplanks.png)
-Eichenblätter | oakleaves | ![oakleaves](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/oakleaves.png)
+Eichneplanken | oakwoodplanks | ![oakplanks](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/oakwoodplanks.png)
+Eichenblätter | oakwoodleaves | ![oakleaves](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/oakwoodleaves.png)
 
 
