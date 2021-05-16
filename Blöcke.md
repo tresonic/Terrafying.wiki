@@ -9,7 +9,7 @@ Gold | gold | ![gold](https://github.com/Tresonic/Terrafying/blob/main/core/asse
 Rubin | ruby | ![ruby](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/ruby.png)
 Uran | uranium | ![uran](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/uranium.png)
 Kupfer | copper | ![copper](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/copper.png)
-Diamant | diamand | ![diamand](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/diamond.png)
+Diamant | diamond | ![diamand](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/diamond.png)
 Kies | gravel | ![gravel](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/gravel.png)
 Sand | sand | ![sand](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/sand.png)
 Bruchstein | cobble | ![cobble](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/cobble.png)
