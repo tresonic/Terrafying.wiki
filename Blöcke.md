@@ -16,5 +16,11 @@ Bruchstein | cobble | ![cobble](https://github.com/Tresonic/Terrafying/blob/main
 Eichenholz | oakwood | ![oakwood](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/oakwood.png)
 Eichneplanken | oakwoodplanks | ![oakplanks](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/oakwoodplanks.png)
 Eichenblätter | oakwoodleaves | ![oakleaves](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/oakwoodleaves.png)
-
-
+Wolle | wool | ![wool](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/wood.png)
+Türe | door | ![door](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/door.png)
+Glas | glass | ![glass](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/glass.png)
+Ziegel | brick | ![brick](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/brick.png)
+Ton | clay | ![clay](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/clay.png)
+Kiste | chest | ![chest](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/chest.png)
+Bett | bed | ![bed](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/bed.png)
+Werkbank | craftingbench | ![craftingbench](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/craftingbench.png)
