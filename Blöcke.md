@@ -2,7 +2,7 @@ Name | ingame | Textur
 --- | --- | --- 
 Stein | stone | ![stone](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/stone.png)
 Erde | dirt | ![dirt](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/dirt.png)
-Gras | grass | ![grass](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/grass.png)
+Grasblock | grass | ![grass](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/grassblock.png)
 Kohle | coal | ![coal](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/coal.png)
 Eisen | iron | ![iron](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/iron.png)
 Gold | gold | ![gold](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/gold.png)
@@ -24,3 +24,4 @@ Ton | clay | ![clay](https://github.com/Tresonic/Terrafying/blob/main/core/asset
 Kiste | chest | ![chest](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/chest.png)
 Bett | bed | ![bed](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/bed.png)
 Werkbank | craftingbench | ![craftingbench](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/craftingbench.png)
+Gras | grassplant | ![grassplant](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/grassplant.png)
