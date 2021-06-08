@@ -6,3 +6,4 @@
   - [[Blöcke]]
   - [[Werkzeuge]]
   - [[Crafting]]
+  - [[Essen]]
