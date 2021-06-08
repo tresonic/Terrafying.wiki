@@ -1,6 +1,7 @@
 must-have:  
 - [ ] chest
 - [ ] crafting
-- [ ] pausemenu  
+- [ ] pausemenu 
+- [ ] farming 
 
 should-have:
