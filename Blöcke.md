@@ -19,7 +19,7 @@ Eichenblätter | oakwoodleaves | ![oakleaves](https://github.com/Tresonic/Terraf
 Wolle | wool | ![wool](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/wood.png)
 Türe | door | ![door](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/door.png) | WOODLIKE | 3.0
 Glas | glass | ![glass](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/glass.png)
-Ziegel | brick | ![brick](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/brick.png) | STONELIKE | 5.0
+Ziegelsteine | bricks | ![bricks](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/bricks.png) | STONELIKE | 5.0
 Blauer Ton | blueclay | ![blueclay](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/clay-blue.png) | STONELIKE | 5.0
 Gelber Ton | yellowclay | ![yellowclay](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/clay-yellow.png) | STONELIKE | 5.0
 Grüner Ton | greenclay | ![greenclay](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/clay-green.png) | STONELIKE | 5.0
@@ -28,5 +28,5 @@ Pinker Ton | pinkclay | ![pinkclay](https://github.com/Tresonic/Terrafying/blob/
 Roter Ton | redclay | ![redclay](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/clay-red.png) | STONELIKE | 5.0
 Kiste | chest | ![chest](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/chest.png) | WOODLIKE | 3.0
 Bett | bed | ![bed](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/bed.png)
-Werkbank | craftingbench | ![craftingbench](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/craftingbench.png) | WOODLIKE | 3.0
+Werkbank | craftingtable | ![craftingtable](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/craftingtable.png) | WOODLIKE | 3.0
 Gras | grassplant | ![grassplant](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/grassplant.png)
