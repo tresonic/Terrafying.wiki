@@ -27,6 +27,6 @@ Oranger Ton | orangeclay | ![orangeclay](https://github.com/Tresonic/Terrafying/
 Pinker Ton | pinkclay | ![pinkclay](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/clay-pink.png) | STONELIKE | 5.0
 Roter Ton | redclay | ![redclay](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/clay-red.png) | STONELIKE | 5.0
 Kiste | chest | ![chest](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/chest.png) | WOODLIKE | 3.0
-Bett | bed | ![bed](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/bed.png)
+Bett | bed | ![bed](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/bed-whole.png)
 Werkbank | craftingtable | ![craftingtable](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/craftingtable.png) | WOODLIKE | 3.0
 Gras | grassplant | ![grassplant](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/grassplant.png)
