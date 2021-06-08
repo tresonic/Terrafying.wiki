@@ -14,5 +14,7 @@ Eisenaxt | ironaxe | ![ironaxe](https://github.com/Tresonic/Terrafying/blob/main
 Diamantaxt | diamondaxe | ![diamondaxe](https://github.com/Tresonic/Terrafying/blob/main/core/assets/items/axe-diamond.png)
 Bogen | bow | ![bow](https://github.com/Tresonic/Terrafying/blob/main/core/assets/items/bow.png)
 Steinhacke | stonehoe | ![stonehoe](https://github.com/Tresonic/Terrafying/blob/main/core/assets/items/hoe-stone.png)
+Eisenhacke | ironhoe | ![ironhoe](https://github.com/Tresonic/Terrafying/blob/main/core/assets/items/hoe-iron.png)
+Diamanthacke | diamondhoe | ![diamondhoe](https://github.com/Tresonic/Terrafying/blob/main/core/assets/items/hoe-diamond.png)
 Pinsel | brush | ![brush](https://github.com/Tresonic/Terrafying/blob/main/core/assets/items/brush.png)
 Jetpack/fliegender Teppich
