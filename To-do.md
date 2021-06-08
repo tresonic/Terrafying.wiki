@@ -1,5 +1,6 @@
 must-have:  
-crafting
-pausemenu  
+- [ ] chest
+- [ ] crafting
+- [ ] pausemenu  
 
 should-have:
