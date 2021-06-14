@@ -3,5 +3,6 @@ must-have:
 - [ ] crafting
 - [ ] pausemenu 
 - [ ] farming 
+- [ ] better map generation
 
 should-have:
