@@ -4,4 +4,8 @@
 - inventory  
 - breaking and placing blocks  
 
-### 08.06.2021 111 Commits
+### 08.06.2021 111 Commits  
+
+### 15.06.2021 >3000 lines of code:
+- better world generation
+- options
