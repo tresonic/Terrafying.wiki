@@ -17,4 +17,4 @@ Steinhacke | stonehoe | ![stonehoe](https://github.com/Tresonic/Terrafying/blob/
 Eisenhacke | ironhoe | ![ironhoe](https://github.com/Tresonic/Terrafying/blob/main/core/assets/items/hoe-iron.png)
 Diamanthacke | diamondhoe | ![diamondhoe](https://github.com/Tresonic/Terrafying/blob/main/core/assets/items/hoe-diamond.png)
 Pinsel | brush | ![brush](https://github.com/Tresonic/Terrafying/blob/main/core/assets/items/brush.png)
-Jetpack/fliegender Teppich
+Jetpack | jetpack | ![brush](https://github.com/Tresonic/Terrafying/blob/main/core/assets/items/jetpack.png)
