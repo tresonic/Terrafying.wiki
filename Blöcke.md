@@ -16,9 +16,15 @@ Bruchstein | cobble | ![cobble](https://github.com/Tresonic/Terrafying/blob/main
 Eichenholz | oakwood | ![oakwood](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/oakwood.png) | WOODLIKE | 3.0
 Eichneplanken | oakwoodplanks | ![oakplanks](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/oakwoodplanks.png) | WOODLIKE | 3.0
 Eichenblätter | oakwoodleaves | ![oakleaves](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/oakwoodleaves.png) | WOODLIKE | 3.0
-Wolle | wool | ![wool](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/wood.png)
+Wolle | wool | ![wool](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/wool-white-standard.png) | NONE | 5.0
+Blaue Wolle | bluewool | ![bluewool](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/wool-blue.png) | NONE | 5.0
+Gelbe Wolle | yellowwool | ![yellowwool](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/wool-yellow.png) | NONE | 5.0
+Grüne Wolle | greenwool | ![greenwool](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/wool-green.png) | NONE | 5.0
+Orange Wolle | orangewool | ![orangewool](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/wool-orange.png) | NONE | 5.0
+Violette Wolle | violettwool | ![violettwool](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/wool-violett.png) | NONE | 5.0
+Rote Wolle | redwool | ![redwool](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/wool-red.png) | NONE | 5.0
 Türe | door | ![door](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/door.png) | WOODLIKE | 3.0
-Glas | glass | ![glass](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/glass.png)
+Fenster | window | ![window](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/window.png)
 Ziegelsteine | bricks | ![bricks](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/bricks.png) | STONELIKE | 5.0
 Blauer Ton | blueclay | ![blueclay](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/clay-blue.png) | STONELIKE | 5.0
 Gelber Ton | yellowclay | ![yellowclay](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/clay-yellow.png) | STONELIKE | 5.0
