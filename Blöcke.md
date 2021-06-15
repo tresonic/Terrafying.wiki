@@ -23,7 +23,7 @@ Grüne Wolle | greenwool | ![greenwool](https://github.com/Tresonic/Terrafying/b
 Orange Wolle | orangewool | ![orangewool](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/orangewool.png) | NONE | 5.0
 Violette Wolle | violetwool | ![violetwool](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/violetwool.png) | NONE | 5.0
 Rote Wolle | redwool | ![redwool](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/redwool.png) | NONE | 5.0
-Türe | door | ![door](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/door.png) | WOODLIKE | 3.0
+Türe | door | ![door](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/door-open.png) | WOODLIKE | 3.0
 Fenster | window | ![window](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/window.png) | NONE | 5.o
 Ziegelsteine | bricks | ![bricks](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/bricks.png) | STONELIKE | 5.0
 Blauer Ton | blueclay | ![blueclay](https://github.com/Tresonic/Terrafying/blob/main/core/assets/blocks/blueclay.png) | STONELIKE | 5.0
