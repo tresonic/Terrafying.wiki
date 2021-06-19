@@ -5,5 +5,8 @@ must-have:
 - [ ] farming 
 - [x] better map generation
 
-should-have:
-MineLevel
+should-have:  
+- [ ] MineLevel  
+
+maybe tomorrow:  
+- [ ] stair
