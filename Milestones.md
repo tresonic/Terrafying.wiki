@@ -9,3 +9,6 @@
 ### 15.06.2021 >3000 lines of code:
 - better world generation
 - options
+### 15.06.2021 >3500 lines of code:
+- working crafting system
+- working chest system
