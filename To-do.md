@@ -6,3 +6,4 @@ must-have:
 - [ ] better map generation
 
 should-have:
+MineLevel
