@@ -1,9 +1,9 @@
 must-have:  
-- [ ] chest
-- [ ] crafting
-- [ ] pausemenu 
+- [x] chest
+- [x] crafting
+- [x] pausemenu 
 - [ ] farming 
-- [ ] better map generation
+- [x] better map generation
 
 should-have:
 MineLevel
