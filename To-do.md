@@ -4,6 +4,9 @@ must-have:
 - [x] pausemenu 
 - [x] better map generation
 - [ ] crafting with craftingtable  
+- [ ] desert  
+- [ ] no blockplacing in entities
+- [ ] crafting recipies!!!!!
 
 should-have:  
 - [x] MineLevel  
