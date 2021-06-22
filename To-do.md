@@ -6,7 +6,7 @@ must-have:
 - [x] better map generation
 
 should-have:  
-- [ ] MineLevel  
+- [x] MineLevel  
 
 maybe tomorrow:  
 - [ ] stair
