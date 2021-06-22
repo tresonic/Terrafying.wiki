@@ -7,6 +7,7 @@ must-have:
 
 should-have:  
 - [x] MineLevel  
+- [ ] Light  
 
 maybe tomorrow:  
 - [ ] stair
