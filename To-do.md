@@ -8,6 +8,7 @@ should-have:
 - [x] MineLevel  
 - [ ] Light  
 - [ ] farming 
+- [ ] text Chat  
 
 maybe tomorrow:  
 - [ ] stair
