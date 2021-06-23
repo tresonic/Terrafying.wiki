@@ -3,16 +3,16 @@ must-have:
 - [x] crafting
 - [x] pausemenu 
 - [x] better map generation
-- [ ] crafting with craftingtable  
-- [ ] desert  
 - [x] no blockplacing in entities
-- [x] crafting recipes
+- [x] crafting recipes  
+- [ ] crafting with craftingtable  
 
 should-have:  
-- [x] MineLevel  
-- [ ] Light  
+- [x] mineLevel  
+- [ ] desert  
+- [ ] light  
 - [ ] farming 
 - [ ] text Chat  
 
 maybe tomorrow:  
-- [ ] stair
+- [ ] stairs
