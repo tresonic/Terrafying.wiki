@@ -6,7 +6,7 @@ must-have:
 - [ ] crafting with craftingtable  
 - [ ] desert  
 - [x] no blockplacing in entities
-- [ ] crafting recipes!!!!!
+- [x] crafting recipes
 
 should-have:  
 - [x] MineLevel  
