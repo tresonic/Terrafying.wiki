@@ -6,6 +6,5 @@
   - [[Blöcke]]
   - [[Werkzeuge]]
   - [[Crafting]]
-  - [[Essen]]
 - Programmierung  
   - [[Klassen]]
