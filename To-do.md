@@ -5,7 +5,7 @@ must-have:
 - [x] better map generation
 - [x] no blockplacing in entities
 - [x] crafting recipes  
-- [ ] crafting with craftingtable  
+- [x] crafting with craftingtable/oven  
 
 should-have:  
 - [x] mineLevel  
