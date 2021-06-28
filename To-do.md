@@ -14,8 +14,5 @@ should-have:
 - [ ] farming 
 - [ ] text Chat  
 
-bonus content:  
-- [x] snake-game  
-
 maybe tomorrow:  
 - [ ] stairs
