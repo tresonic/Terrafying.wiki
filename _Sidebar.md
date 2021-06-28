@@ -8,4 +8,4 @@
   - [[Crafting]]
   - [[Essen]]
 - Programmierung  
-  - [[Struktur]]
+  - [[Klassen]]
