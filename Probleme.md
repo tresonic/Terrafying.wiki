@@ -8,4 +8,4 @@ Individuelle Speicherung, des Ortes und der Zeit, für jeden Block, der für "fa
 ### Text Chat  
 Zeitliche Komplikationen
 ### Treppenblock  
-- Um einen Treppenblock zu generieren, müsste man alle eigentlichen Blöcke aus kleineren Blöcken zusammensetzen, da bei einer Treppe die "Hitbox" kleiner sein müsste, als bei den anderen.
+Um einen Treppenblock zu generieren, müsste man alle eigentlichen Blöcke aus kleineren Blöcken zusammensetzen, da bei einer Treppe die "Hitbox" kleiner sein müsste, als bei den anderen.
