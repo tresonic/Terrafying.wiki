@@ -21,19 +21,19 @@ Ergebnis | Zutaten
 1 Pinker Ton 	| 1 Kies <br /> 1 Sand
 1 Roter Ton     | 1 Kies <br /> 1 Sand
 1 Steinspitzhacke | 2 Eichenplanken <br /> 3 Stein 
-1 Eisenspitzhacke | 2 Eichenplanken <br /> 3 Eisen <be /> 3 Kohle 
-1 Diamantspitzhacke | 2 Eichenplanken <br /> 3 Diamanten <be /> Kohle 3
+1 Eisenspitzhacke | 2 Eichenplanken <br /> 3 Eisen <br /> 3 Kohle 
+1 Diamantspitzhacke | 2 Eichenplanken <br /> 3 Diamanten <br /> 3 Kohle 
 1 Steinschwert | 2 Eichenplanken <br /> 2 Stein
-1 Eisenschwert | 2 Eichenplanken <br /> 3 Eisen <be /> 3 Kohle 
-1 Diamantschwert | 2 Eichenplanken <br /> 3 Eisen <be /> 3 Kohle 
+1 Eisenschwert | 2 Eichenplanken <br /> 3 Eisen <br /> 3 Kohle 
+1 Diamantschwert | 2 Eichenplanken <br /> 3 Eisen <br /> 3 Kohle 
 1 Steinschaufel| 2 Eichenplanken <br /> 2 Stein 
-1 Eisenschwert | 2 Eichenplanken <br /> 2 Eisen <be /> 2 Kohle 
-1 Diamantschwert | 2 Eichenplanken <br /> 2 Diamanten <be /> 2 Kohle 
+1 Eisenschwert | 2 Eichenplanken <br /> 2 Eisen <br /> 2 Kohle 
+1 Diamantschwert | 2 Eichenplanken <br /> 2 Diamanten <br /> 2 Kohle 
 1 Steinaxt| 2 Eichenplanken <br /> 3 Stein 
-1 Eisenaxt | 2 Eichenplanken <br /> 3 Eisen <be /> 3 Kohle 
-1 Diamantaxt | 2 Eichenplanken <br /> 3 Diamanten <be /> 3 Kohle 
+1 Eisenaxt | 2 Eichenplanken <br /> 3 Eisen <br /> 3 Kohle 
+1 Diamantaxt | 2 Eichenplanken <br /> 3 Diamanten <br /> 3 Kohle 
 1 Steinhacke| 2 Eichenplanken <br /> 3 Stein 
-1 Eisenhacke | 2 Eichenplanken <br /> 3 Eisen <be /> 3 Kohle 
-1 Diamanthacke | 2 Eichenplanken <br /> 3 Diamanten <be /> 3 Kohle 
+1 Eisenhacke | 2 Eichenplanken <br /> 3 Eisen <br /> 3 Kohle 
+1 Diamanthacke | 2 Eichenplanken <br /> 3 Diamanten <br /> 3 Kohle 
 1 Pinsel | 2 Eichenplanken <br /> 1 Wolle
 1 Jetpack | 20 Eisen <br /> 50 Kohle <br /> 5 Uran
