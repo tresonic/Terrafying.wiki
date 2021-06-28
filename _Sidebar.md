@@ -8,4 +8,4 @@
   - [[Crafting]]
 - Programmierung  
   - [[Klassen]]
-  - [[Klassendiagramme]]
+  - [[Diagramme]]
