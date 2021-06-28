@@ -2,6 +2,7 @@
 - Entwicklung
   - [[Milestones]]
   - [[To-do]]
+  - [[Probleme]]
 - Spielinhalte
   - [[Blöcke]]
   - [[Werkzeuge]]
