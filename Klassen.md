@@ -17,28 +17,28 @@
 - ItemStack: Enthält ein Item und eine Anzahl und Funktionen um Items hinzuzufügen und wegzunehmen.
 - Recipe: Enthält die Definition eines Rezepts und statisch alle Rezepte.
 ### net  
-- Network
-- OfflinePlayers
-- TerrafyingClient
-- TerrafyingServer
+- Network: Enthält die Klassen der Netzwerk-Pakete und registriert sie für Kryonet.
+- OfflinePlayers: Enthält die Spieler, die auf einem Server gespeichert sind, aber offline sind.
+- TerrafyingClient: Für die Netzwerk-Kommunikation zum Server mithilfe der Bibliothek Kryonet zuständig.
+- TerrafyingServer: Enthält eine serverseitige Welt mit allen Spielern und kommuniziert mit den Clients.
 ### screens  
-- DeathScreen
-- GameScreen
-- LoadingScreen
-- MainMenuScreen
-- NewMapScreen
-- OptionsScreen
-- PauseScreen
+- DeathScreen: Wird angezeigt wenn ein Spieler stirbt, erlaubt das Respawnen und Verlassen des Spiels.
+- GameScreen: Zeigt das eigentliche Spiel, enthält alles, was zum Spiel gehört.
+- LoadingScreen: Wird beim Verbindungsaufbau gezeigt.
+- MainMenuScreen: WIrd als Hauptmenü am Anfang gezeigt und erlaubt das Beitreten zu und Hosten von Servern, das Erstellen neuer Welten und das Verlassen des Spiels.
+- NewMapScreen: Wird während dem Erstellvorgang einer neuen Map angezeigt, wobei der Benutzer die Größe und den Namen wählen kann.
+- OptionsScreen: Kann aus dem PauseScreen heraus aufgerufen werden, erlaubt das Einstellen des FOV und der Tasten.
+- PauseScreen: Kann aus dem GameScreen mit Escape aufgerufen werden.
 ### util  
-- Log
-- Options
-- SimplexNoise
-- Vector2i
+- Log: Hilfsfunktionen zum Loggen mit Unterscheidung Server/Client.
+- Options: Enthält die Einstellungen.
+- SimplexNoise: Noise-Bibliothek zur Map-Erstellung.
+- Vector2i: 2d-Vektor für Integer.
 ### world
-- Block
-- Chunk
-- LoaderSaver
-- Map
-- MapGenerator
-- ServerWorld
-- World
+- Block: Definition und Attribute von Blöcken, enthält statisch alle Blöcke.
+- Chunk: Enthält ein 2d-Array aus 32 Block-Ids, bildet einen Teil der Map.
+- LoaderSaver: Statische Funktionen um Welten zu speichern und zu laden.
+- Map: Enhält die Chunks in einer Hashmap und Funktionen um auf die Blöcke zuzugreifen und sie zu verändern.
+- MapGenerator: Statische Funktionen, um die Welt mit Landschaft zu erzeugen.
+- ServerWorld: Server-Version der World, in der zusätzlich noch die OfflinePlayers gespeichert werden.
+- World: Enthält die Map, einen EntityManager und den Player, also alles was in der Spielwelt vorkommt.
