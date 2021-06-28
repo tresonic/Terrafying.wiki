@@ -14,12 +14,12 @@ Ergebnis | Zutaten
 1 Orange Wolle 	| 1 Eichenblätter
 1 Violette Wolle 	| 1 Eichenblätter
 1 Rote Wolle 	| 1 Eichenblätter
-1 Blauer Ton 	| 1 Kies
-1 Gelber Ton 	| 1 Kies
-1 Grüner Ton 	| 1 Kies
-1 Oranger Ton 	| 1 Kies
-1 Pinker Ton 	| 1 Kies
-1 Roter Ton     | 1 Kies
+1 Blauer Ton 	| 1 Kies <br /> 1 Sand
+1 Gelber Ton 	| 1 Kies <br /> 1 Sand
+1 Grüner Ton 	| 1 Kies <br /> 1 Sand
+1 Oranger Ton 	| 1 Kies <br /> 1 Sand
+1 Pinker Ton 	| 1 Kies <br /> 1 Sand
+1 Roter Ton     | 1 Kies <br /> 1 Sand
 1 Steinspitzhacke | 2 Eichenplanken <br /> 3 Stein 
 1 Eisenspitzhacke | 2 Eichenplanken <br /> 3 Eisen <be /> 3 Kohle 
 1 Diamantspitzhacke | 2 Eichenplanken <br /> 3 Diamanten <be /> Kohle 3
